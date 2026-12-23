@@ -115,4 +115,4 @@ fundamentadas em dados verificáveis e análise humana.
 
 ---
 
-Projeto educacional desenvolvido para
+Projeto educacional desenvolvido para a DIO.
